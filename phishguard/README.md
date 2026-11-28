@@ -1,4 +1,4 @@
-# PhishGuard — AI Phishing Email Analyzer
+# PhishGuard: AI Phishing Email Analyzer
 
 An AI-powered tool that analyzes emails for phishing threats and generates targeted security awareness training modules based on what it finds.
 
